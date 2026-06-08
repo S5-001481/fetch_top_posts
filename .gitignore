@@ -1,0 +1,5 @@
+config.py
+run.bat
+__pycache__/
+*.pyc
+.vscode
